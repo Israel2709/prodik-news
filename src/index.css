@@ -1,0 +1,324 @@
+@import "tailwindcss";
+
+:root {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light;
+  color: #1f2937;
+  background-color: #f3f4f6;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  font-weight: 500;
+  color: #646cff;
+  text-decoration: inherit;
+}
+a:hover {
+  color: #535bf2;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  color: #1f2937;
+  background-color: #f3f4f6;
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+}
+
+button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: #1a1a1a;
+  cursor: pointer;
+  transition: border-color 0.25s;
+}
+button:hover {
+  border-color: #646cff;
+}
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color: #213547;
+    background-color: #ffffff;
+  }
+  a:hover {
+    color: #747bff;
+  }
+  button {
+    background-color: #f9f9f9;
+  }
+}
+
+/* Estilos para TipTap Editor */
+.ProseMirror {
+  outline: none;
+  color: #1f2937;
+  background-color: #ffffff;
+}
+
+.ProseMirror p {
+  margin: 0.75em 0;
+  color: #1f2937;
+}
+
+.ProseMirror p.is-editor-empty:first-child::before {
+  content: attr(data-placeholder);
+  float: left;
+  color: #adb5bd;
+  pointer-events: none;
+  height: 0;
+}
+
+.ProseMirror h1 {
+  font-size: 2em;
+  font-weight: bold;
+  margin: 0.67em 0;
+  color: #1f2937;
+}
+
+.ProseMirror h2 {
+  font-size: 1.5em;
+  font-weight: bold;
+  margin: 0.75em 0;
+  color: #1f2937;
+}
+
+.ProseMirror h3 {
+  font-size: 1.17em;
+  font-weight: bold;
+  margin: 0.83em 0;
+  color: #1f2937;
+}
+
+.ProseMirror ul,
+.ProseMirror ol {
+  padding-left: 1.5em;
+  margin: 1em 0;
+}
+
+.ProseMirror ul {
+  list-style-type: disc;
+}
+
+.ProseMirror ol {
+  list-style-type: decimal;
+}
+
+.ProseMirror li {
+  margin: 0.5em 0;
+  color: #1f2937;
+}
+
+.ProseMirror img {
+  max-width: 100%;
+  height: auto;
+  margin: 1em 0;
+  border-radius: 8px;
+}
+
+.ProseMirror a {
+  color: #2563eb;
+  text-decoration: underline;
+}
+
+.ProseMirror strong {
+  font-weight: bold;
+}
+
+.ProseMirror em {
+  font-style: italic;
+}
+
+.ProseMirror s {
+  text-decoration: line-through;
+}
+
+/* Estilos para campos de formulario */
+input[type="text"],
+input[type="email"],
+input[type="password"],
+textarea,
+select {
+  color: #1f2937 !important;
+  background-color: #ffffff !important;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: #9ca3af;
+  opacity: 1;
+}
+
+/* Estilos para textos dentro de botones azules - siempre blancos */
+button.bg-blue-600,
+button.bg-blue-700,
+.bg-blue-600 button,
+.bg-blue-700 button {
+  color: white !important;
+}
+
+button.bg-blue-600 *,
+button.bg-blue-700 *,
+.bg-blue-600 *,
+.bg-blue-700 * {
+  color: white !important;
+}
+
+button.bg-blue-600 a,
+button.bg-blue-600 a:visited,
+button.bg-blue-600 a:hover,
+button.bg-blue-600 a:active,
+button.bg-blue-600 a:focus,
+button.bg-blue-700 a,
+button.bg-blue-700 a:visited,
+button.bg-blue-700 a:hover,
+button.bg-blue-700 a:active,
+button.bg-blue-700 a:focus,
+.bg-blue-600 a,
+.bg-blue-600 a:visited,
+.bg-blue-600 a:hover,
+.bg-blue-600 a:active,
+.bg-blue-600 a:focus,
+.bg-blue-700 a,
+.bg-blue-700 a:visited,
+.bg-blue-700 a:hover,
+.bg-blue-700 a:active,
+.bg-blue-700 a:focus {
+  color: white !important;
+}
+
+button.bg-blue-600 span,
+button.bg-blue-700 span,
+.bg-blue-600 span,
+.bg-blue-700 span {
+  color: white !important;
+}
+
+button.bg-blue-600 svg,
+button.bg-blue-700 svg,
+.bg-blue-600 svg,
+.bg-blue-700 svg {
+  color: white !important;
+  stroke: white !important;
+  fill: white !important;
+}
+
+/* Estilos para el contenido de noticias en detalle */
+.news-content {
+  color: #1f2937;
+  line-height: 1.75;
+}
+
+.news-content h1,
+.news-content h2,
+.news-content h3 {
+  color: #111827;
+  font-weight: 700;
+  margin-top: 2em;
+  margin-bottom: 1em;
+}
+
+.news-content h1 {
+  font-size: 2.25em;
+}
+
+.news-content h2 {
+  font-size: 1.875em;
+}
+
+.news-content h3 {
+  font-size: 1.5em;
+}
+
+.news-content p {
+  margin-bottom: 1.5em;
+  color: #374151;
+}
+
+.news-content img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  margin: 2em 0;
+}
+
+.news-content ul,
+.news-content ol {
+  margin: 1.5em 0;
+  padding-left: 2em;
+}
+
+.news-content li {
+  margin: 0.75em 0;
+  color: #374151;
+}
+
+.news-content a {
+  color: #2563eb;
+  text-decoration: underline;
+}
+
+.news-content a:hover {
+  color: #1d4ed8;
+}
+
+.news-content strong {
+  font-weight: 700;
+  color: #111827;
+}
+
+.news-content em {
+  font-style: italic;
+}
+
+.news-content blockquote {
+  border-left: 4px solid #3b82f6;
+  padding-left: 1.5em;
+  margin: 2em 0;
+  font-style: italic;
+  color: #6b7280;
+}
+
+.news-content code {
+  background-color: #f3f4f6;
+  padding: 0.2em 0.4em;
+  border-radius: 4px;
+  font-size: 0.9em;
+  color: #dc2626;
+}
+
+.news-content pre {
+  background-color: #1f2937;
+  color: #f9fafb;
+  padding: 1.5em;
+  border-radius: 8px;
+  overflow-x: auto;
+  margin: 2em 0;
+}
+
+.news-content pre code {
+  background-color: transparent;
+  color: inherit;
+  padding: 0;
+}
+
